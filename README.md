@@ -1,2 +1,2 @@
-# CIFAR-10-ComVi-App
-still ongoing
+# cifar10-onnx-fastapi-deployment
+
